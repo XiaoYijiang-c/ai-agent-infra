@@ -1,0 +1,15 @@
+{
+  "id": "",
+  "tmux_session": "",
+  "agent": "codex",
+  "description": "",
+  "repo": "",
+  "worktree": "",
+  "branch": "",
+  "started_at": null,
+  "status": "pending",
+  "notify_on_complete": true,
+  "original_prompt": "",
+  "retry_count": 0,
+  "max_retries": 3
+}
