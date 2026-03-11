@@ -1,0 +1,13 @@
+{
+  "id": "",
+  "name": "",
+  "description": "",
+  "branch": "",
+  "worktree_path": "",
+  "status": "pending",
+  "created_at": "",
+  "started_at": null,
+  "completed_at": null,
+  "result": null,
+  "retry_count": 0
+}
