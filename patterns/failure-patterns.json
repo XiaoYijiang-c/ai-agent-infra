@@ -1,0 +1,11 @@
+{
+  "patterns": [
+    {
+      "task_id": "test-task",
+      "failure_reason": "file not found",
+      "original_prompt": "implement feature X",
+      "improved_prompt": "implement feature X\n\nNote: Some files were not found. Check the exact file paths before implementing.",
+      "timestamp": "2026-03-11T19:53:39.030318Z"
+    }
+  ]
+}
